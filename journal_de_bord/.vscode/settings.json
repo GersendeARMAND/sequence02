@@ -1,0 +1,8 @@
+{
+  "files.eol": "\n",
+
+  "[html][css][javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true
+  }
+}
