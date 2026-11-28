@@ -1,6 +1,6 @@
 # Lignes de commandes découvertes :
 
-* echo "lemot" >> carnet.txt : Ecrire entre guillemets un mot dans un fichier.txt ;
+* echo "lemot" >> carnet.txt : Ecrit le mot  entre guillemets dans un fichier.txt ;
 
 * pwd : permet de savoir où l'on se situe dans nos dossiers ;
 
