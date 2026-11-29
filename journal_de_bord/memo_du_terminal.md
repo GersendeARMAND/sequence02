@@ -1,6 +1,6 @@
 # Lignes de commandes découvertes :
 
-* echo "lemot" >> carnet.txt : Ecrit le mot  entre guillemets dans un fichier.txt ;
+* echo "lemot" >> carnet.txt : Ecrit le mot entre guillemets dans un fichier.txt ;
 
 * pwd : permet de savoir où l'on se situe dans nos dossiers ;
 
@@ -45,6 +45,8 @@
 
 * mkdir -p "nom_du_dossier/nom_du_dossier" : créer un nouveau dossier dans un autre nouveau dossier ;
 
+* mkdir sprint_{01..10} : crée dix dossiers allant de sprint_01 à sprint_10.
+
 * cd nom_du_dossier/nom_du_fichier dossier_de_destination/sous-dossier_de_destination : copie un fichier vers un autre dossier de destination ;
 
 * mv ancien_nom.txt nouveau_nom.txt : renomme le fichier ;
@@ -63,5 +65,19 @@
     - head -n 1 : affiche uniquement la première ligne (le secteur le plus fréquent).
 
 * bash verifier.sh final > diplome.txt : télécharge dans un dossier un fichier.txt ;
+
+* find nom_du_dossier -type f | wc -l : compte le nombre de fichier dans un dossier, sous dossiers compris.
+    - chemin/du/dossier : le dossier cible (utilisez un . pour le dossier courant)
+    - -type f : ne compte que les fichiers réguliers, sous dossier inclus (sans compter les dossiers eux-mêmes)
+    - | wc -l : compte le nombre de lignes renvoyées par find.
+
+* grep -i "mafate" sorties.csv | cut -d';' -f4 | awk '{somme += $1} END {print somme}' : 
+    - grep -i "mafate" sorties.csv : filtre les lignes du fichier, -i ignore la casse (majuscule/minuscule), résultats transmis (|) : uniquement les lignes complètes contenant le mot "mafate".
+    - cut -d';' -f4 : -d';' : indique que le séparateur est un point-virgule, -f4 : sélectionne le 4e champ, c'est-à-dire la 4e colonne.
+    - awk '{somme += $1} END {print somme}' : additionne tous les nombres reçus et affiche le total, {somme += $1} : pour chaque ligne reçue, ajoute sa valeur ($1, devenue la 1ère et unique colonne après cut) à une variable nommée somme, END {print somme} : une fois que toutes les lignes ont été lues, affiche la valeur finale de somme.
+    - le symbole | sert de tuyau pour envoyer le résultat d'une commande directement en entrée de la suivante.
+
+* history | grep find : retrouve la ligne de commande utilisée sans la retaper.
+ou history | grep etape5.
 
 * 
