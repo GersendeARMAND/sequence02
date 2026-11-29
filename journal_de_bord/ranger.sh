@@ -1,6 +1,6 @@
 #!/bin/bash
 
-echo "--- Etape1 : créer deux sous-dossier à un dossier ---"
+echo "--- Etape1 : créer deux sous-dossiers à un dossier ---"
 mkdir -p agence/{mon_bureau/docs,mon_bureau/archives}
 echo "--- Etape2 : copier un fichier d'un dossier vers un autre dossier ---"
 cd accueil/charte.txt mon_bureau/docs
