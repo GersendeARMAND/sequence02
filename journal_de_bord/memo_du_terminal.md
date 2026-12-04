@@ -80,4 +80,39 @@
 * history | grep find : retrouve la ligne de commande utilisée sans la retaper.
 ou history | grep etape5.
 
-* 
+* git config --global user.name "username" : configure ton nom d'utilisateur, dans Git, pour chaque signature de commit ;
+
+* git config --global user.email "useremail" : configure ton email dans Git, pour chaque signature de commit ;
+
+* git status : permet d'afficher l'état actuel du répertoire de travail et de la zone de préparation d'un dépôt Git, sans modifier les fichiers ni l'historique.
+
+* git init : permet de créer un nouveau dépôt Git vide ou de réinitialiser un dépôt existant dans le répertoire courant.
+
+* git add : permet d'ajouter des modifications de votre répertoire de travail vers la zone de préparation (staging area ou index) afin de les inclure dans le prochain commit.
+
+* git commit : permet d'enregistrer définitivement dans l'historique local du dépôt les modifications qui ont été préparées dans la zone d'index (staging area) via git add.
+
+* git log : permet d'afficher l'historique des commits enregistrés dans le dépôt Git, du plus récent au plus ancien.
+
+* git diff : permet d'afficher les différences ligne par ligne entre deux états de votre projet (modifications en cours, fichiers indexés, commits ou branches).
+
+* git restore --fichier.ext : écrase vos modifications locales non indexées pour revenir à l'état du dernier commit (ou de l'index).
+
+* git restore --staged nom_du_fichier : retire le fichier de la zone de préparation (annule un git add), tout en conservant vos modifications dans le fichier local.
+
+* git switch nom_branche : permet de basculer d'une branche à une autre.
+
+* git branch dossier/fichier : permet de lister, créer, renommer ou supprimer des branches dans votre dépôt Git. Contrairement à git switch, elle gère les branches sans basculer automatiquement dessus.
+
+* git merge docs/objectifs (depuis la branche main): permet de fusionner l'historique d'une autre branche dans votre branche actuelle.
+
+* git log : affiche l'historique des commits enregistrés dans votre dépôt Git, du plus récent au plus ancien.
+
+* git show c16cb48 : permet d'afficher les détails complets d'un objet Git précis (le plus souvent un commit, mais aussi un tag ou un fichier à une version donnée), incluant ses métadonnées et le détail des modifications (diff).
+
+* git remote add origin https://github.com/GersendeARMAND/journal_de_bord.git : ajoute un dépôt distant nommé origin, lié à votre dépôt GitHub.
+
+* git push -u origin main : envoie la branche main sur GitHub et définit origin/main comme branche de suivi par défaut.
+
+* git pull :  télécharge les modifications d'un dépôt distant et les intègre immédiatement dans votre branche locale actuelle. Elle combine git fetch (récupération des données) suivie d'une intégration (merge ou rebase).
+
